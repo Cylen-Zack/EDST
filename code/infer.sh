@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=0  python evaluation.py   --result_path  '/root/autodl-tmp/EDST/ours_results/sparse_swin_120'   --inference  --tensorboard --sample_duration 4    --sample_t_stride 4  --inference_sample_duration 4 --test_epoch '/root/autodl-tmp/EDST/result/sparse_swin/save_120.pth'
